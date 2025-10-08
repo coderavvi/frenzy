@@ -49,7 +49,7 @@ Your role is to:
     },
     ...history?.map((message) => ({
       role: message.role,
-      content: message.message,
+      content: message.content,
     })),
   ];
 
